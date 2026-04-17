@@ -1,0 +1,463 @@
+/* Full page */
+.doctor-dashboard {
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+/* Navbar */
+.navbar {
+  background: #16a34a;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar button {
+  background: red;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Container */
+.container {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input */
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Textarea */
+.card textarea {
+  width: 100%;
+  height: 100px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.card button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #15803d;
+}
+
+.message {
+  color: red;
+  font-weight: bold;
+}
+.admin-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #e0f2fe, #bae6fd);
+  padding: 40px;
+  text-align: center;
+}
+
+.admin-container h1 {
+  margin-bottom: 30px;
+  color: #0369a1;
+}
+
+.admin-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap; /* FIX responsiveness */
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.card button {
+  width: 100%;
+  padding: 10px;
+  background: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #0369a1;
+}
+
+.message {
+  margin-top: 20px;
+  font-weight: bold;
+}
+/* Page */
+.pharma-dashboard {
+  min-height: 100vh;
+  background: #f3e8ff;
+}
+
+/* Navbar */
+.navbar {
+  background: #7c3aed;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar button {
+  background: red;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Container */
+.container {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input */
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.card button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #6d28d9;
+}
+
+/* Medicine box */
+.medicine {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f5f3ff;
+  border-radius: 6px;
+}
+
+/* Message */
+.message {
+  color: red;
+  font-weight: bold;
+}
+/* Page */
+.diagnosis-dashboard {
+  min-height: 100vh;
+  background: #fef9c3;
+}
+
+/* Navbar */
+.navbar {
+  background: #eab308;
+  color: black;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Container */
+.container {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input */
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.card button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #eab308;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #ca8a04;
+}
+
+/* Test */
+.test {
+  padding: 10px;
+  margin-top: 8px;
+  background: #fef3c7;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.test.active {
+  background: #fde047;
+  font-weight: bold;
+}
+
+/* Textarea */
+.card textarea {
+  width: 100%;
+  height: 100px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* History */
+.history {
+  margin-top: 10px;
+  padding: 10px;
+  background: #fff7ed;
+  border-radius: 6px;
+}
+
+/* Message */
+.message {
+  color: red;
+  font-weight: bold;
+}
+.generated-id {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: green;
+}
+/*patient dashboard*/
+/* Full page */
+.patient-dashboard-container {
+  height: 100vh;
+  background: linear-gradient(to right, #fef3c7, #fde68a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.patient-dashboard-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Title */
+.patient-dashboard-card h2 {
+  margin-bottom: 20px;
+  color: #92400e;
+}
+
+/* Inputs */
+.patient-dashboard-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Button */
+.patient-dashboard-card button {
+  width: 100%;
+  padding: 10px;
+  background-color: #f59e0b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.patient-dashboard-card button:hover {
+  background-color: #d97706;
+}
+
+/* Message */
+.message {
+  margin-top: 10px;
+  font-size: 14px;
+}
+/* Full page */
+.pharma-dashboard {
+  min-height: 100vh;
+  background: #f3e8ff;
+}
+
+/* Navbar */
+.navbar {
+  background: #7c3aed;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar button {
+  background: red;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Container */
+.container {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input */
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.card button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #6d28d9;
+}
+
+/* Medicine box */
+.medicine {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f5f3ff;
+  border-radius: 6px;
+}
+
+/* Message */
+.message {
+  color: red;
+  font-weight: bold;
+}
+.test {
+  padding: 10px;
+  margin: 5px 0;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.test.active {
+  background: #22c55e;
+  color: white;
+}
