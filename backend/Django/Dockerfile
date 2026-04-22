@@ -21,9 +21,6 @@ RUN pip install --upgrade pip && \
 # Copy the rest of the application code
 COPY . .
 
-# Collect static files for production
-RUN python manage.py collectstatic --noinput
-
 # Expose port 8000
 EXPOSE 8000
 

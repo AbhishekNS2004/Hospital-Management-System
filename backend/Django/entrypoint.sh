@@ -1,11 +1,14 @@
 #!/bin/sh
 
-echo "Waiting for MySQL to be ready..."
+echo "============================================"
+echo "  Hospital Backend — Container Starting Up"
+echo "============================================"
 
-# Wait until MySQL is accepting connections
-while ! python -c "
-import MySQLdb
-import os
+echo "[1/4] Waiting for MySQL to be ready..."
+
+# Retry loop — wait until MySQL accepts connections
+until python -c "
+import MySQLdb, os, sys
 try:
     MySQLdb.connect(
         host=os.environ.get('DB_HOST', 'db'),
@@ -14,17 +17,26 @@ try:
         db=os.environ.get('DB_NAME', 'patient_db'),
         port=int(os.environ.get('DB_PORT', 3306))
     )
-    print('MySQL ready!')
+    sys.exit(0)
 except Exception as e:
-    print(f'MySQL not ready: {e}')
-    exit(1)
-" 2>/dev/null; do
-  echo "MySQL not ready yet — retrying in 3 seconds..."
+    sys.exit(1)
+"; do
+  echo "  MySQL not ready yet — retrying in 3 seconds..."
   sleep 3
 done
 
-echo "Running migrations..."
+echo "  MySQL is ready!"
+
+echo "[2/4] Running database migrations..."
 python manage.py migrate --noinput
 
-echo "Starting Gunicorn server..."
-exec gunicorn Django.wsgi:application --bind 0.0.0.0:8000 --workers 3 --timeout 120
+echo "[3/4] Collecting static files..."
+python manage.py collectstatic --noinput
+
+echo "[4/4] Starting Gunicorn server..."
+exec gunicorn Django.wsgi:application \
+  --bind 0.0.0.0:8000 \
+  --workers 3 \
+  --timeout 120 \
+  --access-logfile - \
+  --error-logfile -
