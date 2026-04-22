@@ -1,0 +1,11 @@
+# Django Backend — Production Requirements
+# Only the packages needed to run the hospital backend
+# (excludes ML/data science packages from local dev environment)
+
+Django==6.0.3
+djangorestframework==3.17.1
+django-cors-headers==4.9.0
+mysqlclient==2.2.8
+gunicorn==21.2.0
+python-dotenv==1.0.1
+Pillow==11.3.0
